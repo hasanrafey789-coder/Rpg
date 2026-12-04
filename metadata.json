@@ -1,0 +1,6 @@
+{
+  "name": "Aetherwind",
+  "description": "An open-world 3D elemental action RPG with party switching, elemental reactions, wind gliding, and ancient shrine purification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
